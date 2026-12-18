@@ -1,16 +1,111 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Student Management System
 
-Currently, two official plugins are available:
+A full-stack Student Management Application developed using React,
+Django REST Framework, and PostgreSQL.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Objective
 
-## React Compiler
+To understand frontend development, backend development,
+database connectivity, REST APIs, and CRUD operations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- Axios
+- Git and GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- Add new students
+- View all student records
+- Update student information
+- Delete student records
+- Search students
+- Dashboard statistics
+- PostgreSQL database integration
+- Responsive user interface
+
+## Project Structure
+
+Day20_Student_Management/
+- backend/
+- frontend/
+- README.md
+
+## Backend Setup
+
+1. Navigate to backend:
+
+   cd backend
+
+2. Create virtual environment:
+
+   python -m venv venv
+
+3. Activate environment:
+
+   venv\Scripts\activate
+
+4. Install packages:
+
+   pip install -r requirements.txt
+
+5. Configure PostgreSQL credentials in settings.py.
+
+6. Run migrations:
+
+   python manage.py makemigrations
+   python manage.py migrate
+
+7. Start server:
+
+   python manage.py runserver
+
+## Frontend Setup
+
+1. Navigate to frontend:
+
+   cd frontend
+
+2. Install packages:
+
+   npm install
+
+3. Start React:
+
+   npm run dev
+
+## API Endpoints
+
+| Method | Endpoint | Operation |
+|--------|----------|-----------|
+| GET | /api/students/ | View students |
+| POST | /api/students/ | Add student |
+| GET | /api/students/1/ | View one student |
+| PUT | /api/students/1/ | Update student |
+| DELETE | /api/students/1/ | Delete student |
+
+## Database
+
+PostgreSQL
+
+Database Name: student_management
+
+Table Name: students_student
+
+## Learning Outcomes
+
+- React frontend development
+- Django REST Framework
+- PostgreSQL connectivity
+- REST API integration
+- CRUD operations
+- GitHub documentation
